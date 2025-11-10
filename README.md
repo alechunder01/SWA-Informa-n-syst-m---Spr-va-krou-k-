@@ -1,4 +1,4 @@
-# SWA Informační systém - Půjčovna lyží
+# Informační systém - Půjčovna lyží
 Webový informační systém pro půjčovnu lyží, který umožňuje evidenci zákazníků, rezervací a dostupnosti lyžařského vybavení. Cílem systému je zjednodušit provoz půjčovny a zpřehlednit proces půjčování pro zaměstnance i zákazníky.
 
 ## Cíl systémů a komu slouží
