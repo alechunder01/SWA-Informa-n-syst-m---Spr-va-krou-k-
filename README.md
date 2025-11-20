@@ -1,6 +1,8 @@
 # Informační systém - Půjčovna lyží
 Webový informační systém pro půjčovnu lyží, který umožňuje evidenci zákazníků, rezervací a dostupnosti lyžařského vybavení. Cílem systému je zjednodušit provoz půjčovny a zpřehlednit proces půjčování pro zaměstnance i zákazníky.
 
+[Odkaz na Figmu](https://www.figma.com/design/dqgk11p5QKlWPQWsOB2b43/SkiRent?node-id=2-1170&t=XOSUDmIAOEMIdpid-1)
+
 ## Cíl systémů a komu slouží
 Cílová skupina:
 - Zákazníci
