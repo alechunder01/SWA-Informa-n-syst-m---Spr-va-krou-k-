@@ -13,7 +13,12 @@ Cíl systému:
 - nahradit papírování
 
 ## Základní funkce
-**Pro zákazníka**
+- organizace zboží
+- organizace rezervací
+- hlídání tržeb
+
+## Role
+**Zákazník**
 - prohlížet si nabídku dostupného zboží
 - rezervovat si vybavení
 - zaplatit
