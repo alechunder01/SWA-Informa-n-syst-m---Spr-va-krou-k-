@@ -35,6 +35,9 @@ Cíl systému:
 - nastavovat ceny
 - přehled
 
+**Tabulka práv**
+![obrázek tabulky práv](tabulka.png "Tabulka práv")
+
 ## Spravovaná data
 | Název datové entity  | Popis                                                                 |
 | -------------------- | --------------------------------------------------------------------- |
